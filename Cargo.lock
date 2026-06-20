@@ -590,7 +590,7 @@ dependencies = [
 
 [[package]]
 name = "shigoto-fsm"
-version = "0.1.7"
+version = "0.1.8"
 
 [[package]]
 name = "shigoto-gate"
